@@ -9,6 +9,7 @@ An archive of solved **USACO Silver** problems. All solutions are written in **C
 | `bcount.cpp` | Breed Counting |
 | `hps.cpp` | Hoof, Paper, Scissors |
 | `div7.cpp` | Subsequences Summing to 7 |
+| `lemonade.cpp` | Lemonade Line |
 
 ## Compilation
 
