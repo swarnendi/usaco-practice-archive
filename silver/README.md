@@ -10,6 +10,7 @@ An archive of solved **USACO Silver** problems. All solutions are written in **C
 | `hps.cpp` | Hoof, Paper, Scissors |
 | `div7.cpp` | Subsequences Summing to 7 |
 | `lemonade.cpp` | Lemonade Line |
+| `highcard.cpp` | High Card Wins |
 
 ## Compilation
 
