@@ -29,6 +29,7 @@ An archive of solved **USACO Bronze** problems. All solutions are written in **C
 | `dice.cpp` | Non Transitive Dice |
 | `last.cpp` | Don't Be Last! |
 | `unfunny-joke-ii.cpp` | Why Did The Cow Cross The Road II |
+| `lineup.cpp` | Livestock Lineup |
 
 ## Compilation
 
