@@ -17,7 +17,7 @@ An archive of solved **USACO Bronze** problems. All solutions are written in **C
 | `place.cpp` | Out of Place |
 | `rounding.cpp` | Roundabout Rounding |
 | `sequences.cpp` | Printing Sequences |
-| `sleep.cpp` | Sleepy Cow Herding / Sorting |
+| `sleep.cpp` | Sleeping in Class |
 | `square.cpp` | Square Pasture |
 | `stall.cpp` | Just Stalling |
 | `triangle.cpp` | Triangles |
