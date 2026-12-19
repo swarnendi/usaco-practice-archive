@@ -30,7 +30,8 @@ An archive of solved **USACO Bronze** problems. All solutions are written in **C
 | `last.cpp` | Don't Be Last! |
 | `unfunny-joke-ii.cpp` | Why Did The Cow Cross The Road II |
 | `lineup.cpp` | Livestock Lineup |
-| `lotta-odd-photos.cpp` | Even More Odd Photos | 
+| `lotta-odd-photos.cpp` | Even More Odd Photos |
+| `rut.cpp` | Stuck in a Rut |
 
 ## Compilation
 
