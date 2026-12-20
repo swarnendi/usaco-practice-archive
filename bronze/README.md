@@ -32,6 +32,7 @@ An archive of solved **USACO Bronze** problems. All solutions are written in **C
 | `lineup.cpp` | Livestock Lineup |
 | `lotta-odd-photos.cpp` | Even More Odd Photos |
 | `rut.cpp` | Stuck in a Rut |
+| `factory.cpp` | Milk Factory |
 
 ## Compilation
 
