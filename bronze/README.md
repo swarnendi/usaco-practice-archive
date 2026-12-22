@@ -36,6 +36,7 @@ An archive of solved **USACO Bronze** problems. All solutions are written in **C
 | `moo-time-i.cpp` | It's Mooing Time I |
 | `cheese.cpp` | Farmer John's Cheese Block |
 | `sleepy-cow-sorting.cpp` | Sleepy Cow Sorting |
+| `mooing-time-ii.cpp` | It's Mooing Time II |
 
 ## Compilation
 
