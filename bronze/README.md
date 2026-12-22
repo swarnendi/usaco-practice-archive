@@ -35,6 +35,7 @@ An archive of solved **USACO Bronze** problems. All solutions are written in **C
 | `factory.cpp` | Milk Factory |
 | `moo-time-i.cpp` | It's Mooing Time I |
 | `cheese.cpp` | Farmer John's Cheese Block |
+| `sleepy-cow-sorting.cpp` | Sleepy Cow Sorting |
 
 ## Compilation
 
