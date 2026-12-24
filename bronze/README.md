@@ -40,6 +40,7 @@ An archive of solved **USACO Bronze** problems. All solutions are written in **C
 | `productivity.cpp` | Maximizing Productivity |
 | `leaders.cpp` | Leaders |
 | `race.cpp` | Race |
+| `palindrome.cpp` | Palindrome Game |
 
 ## Compilation
 
