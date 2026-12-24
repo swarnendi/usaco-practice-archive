@@ -38,6 +38,7 @@ An archive of solved **USACO Bronze** problems. All solutions are written in **C
 | `sleepy-cow-sorting.cpp` | Sleepy Cow Sorting |
 | `mooing-time-ii.cpp` | It's Mooing Time II |
 | `productivity.cpp` | Maximizing Productivity |
+| `leaders.cpp` | Leaders |
 
 ## Compilation
 
