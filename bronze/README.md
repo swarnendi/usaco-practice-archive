@@ -41,6 +41,7 @@ An archive of solved **USACO Bronze** problems. All solutions are written in **C
 | `leaders.cpp` | Leaders |
 | `race.cpp` | Race |
 | `palindrome.cpp` | Palindrome Game |
+| `moo-operations.cpp` | Moo Operations |
 
 ## Compilation
 
