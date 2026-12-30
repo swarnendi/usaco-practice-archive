@@ -43,6 +43,7 @@ An archive of solved **USACO Bronze** problems. All solutions are written in **C
 | `palindrome.cpp` | Palindrome Game |
 | `moo-operations.cpp` | Moo Operations |
 | `photoshoot.cpp` | Photoshoot |
+| `more-odd-photos.cpp` | More Odd Photos |
 
 ## Compilation
 
