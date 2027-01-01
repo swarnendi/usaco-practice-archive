@@ -44,6 +44,7 @@ An archive of solved **USACO Bronze** problems. All solutions are written in **C
 | `moo-operations.cpp` | Moo Operations |
 | `photoshoot.cpp` | Photoshoot |
 | `more-odd-photos.cpp` | More Odd Photos |
+| `chip.cpp` | Chip Exchange |
 
 ## Compilation
 
